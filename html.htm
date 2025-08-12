@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Seu Nome — Links</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="description" content="Página de links editável em HTML (1 arquivo)." />
+  <style>
+    :root{
+      /* ====== PERSONALIZE AQUI ======
+         Troque a cor principal uma única vez
+         Ex.: #ff4d00, #f97316, #ef4444, #0ea5e9  */
+      --brand: #ea580c; /* laranja escuro puxando pro vermelho */
+    }
+    .brand{ color: var(--brand); }
+    .bg-brand{ background: var(--brand); }
+    .ring-brand{ box-shadow: 0 0 0 2px var(--brand) inset; }
+  </style>
+</head>
+<body class="min-h-screen bg-neutral-950 text-neutral-100 antialiased selection:bg-neutral-800">
+  <!-- Fundo com gradiente sutil -->
+  <div class="pointer-events-none fixed inset-0 -z-10">
+    <div class="absolute inset-0 opacity-40" style="background: radial-gradient(1200px 600px at 50% -10%, rgba(234,88,12,.25), transparent 60%), radial-gradient(800px 800px at -10% 110%, rgba(234,88,12,.12), transparent 50%), radial-gradient(800px 800px at 110% 110%, rgba(234,88,12,.12), transparent 50%)"></div>
+  </div>
+
+  <main class="mx-auto w-full max-w-xl px-4 py-10 sm:py-14">
+    <!-- ====== HEADER ====== -->
+    <header class="flex flex-col items-center gap-4 text-center">
+      <!-- FOTO DE PERFIL: troque o src -->
+      <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=240&auto=format&fit=crop" alt="Seu Nome" class="h-24 w-24 rounded-full object-cover ring-2 ring-neutral-800" />
+
+      <!-- NOME E TAGLINE -->
+      <div>
+        <h1 class="text-2xl font-bold tracking-tight">Seu Nome</h1>
+        <p class="mt-1 text-sm text-neutral-300">Tagline direta: <span class="brand font-semibold">posicionamento + vendas</span>.</p>
+      </div>
+
+      <!-- BOTÕES RÁPIDOS (opcional) -->
+      <div class="mt-2 flex flex-wrap items-center justify-center gap-3">
+        <a href="#contato" class="rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white shadow hover:opacity-95 focus:outline-none focus:ring-2 focus:ring-orange-500/60">Falar com o Time</a>
+        <a href="#mentoria" class="rounded-full border border-neutral-700 px-4 py-2 text-sm font-semibold text-neutral-100 hover:bg-neutral-900 focus:outline-none focus:ring-2 focus:ring-orange-500/30">Aplicar para Mentoria</a>
+      </div>
+    </header>
+
+    <!-- DIVISOR -->
+    <div class="mx-auto my-8 h-px w-24 bg-neutral-800"></div>
+
+    <!-- ====== LISTA DE LINKS (DUPLIQUE ITENS À VONTADE) ====== -->
+    <section class="space-y-3">
+      <!-- ITEM 1 -->
+      <a href="#robo-de-narrativas" class="group block rounded-2xl border border-neutral-800 bg-neutral-900/40 p-4 transition hover:translate-x-0.5 hover:border-neutral-700 hover:bg-neutral-900">
+        <div class="flex items-start gap-3">
+          <!-- ÍCONE inline SVG (pode trocar por outro) -->
+          <span class="mt-1 inline-flex h-9 w-9 items-center justify-center rounded-xl bg-neutral-800 ring-brand">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5">
+              <path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" class="text-neutral-300" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <div class="flex-1">
+            <h3 class="text-base font-semibold leading-tight">Robô de Narrativas</h3>
+            <p class="mt-1 text-sm text-neutral-300">Stories e carrosséis prontos: peça ▶️ gera arte ▶️ posta. Feito pra vender, não pra enfeitar.</p>
+            <div class="mt-3 flex items-center gap-2 text-xs text-neutral-400">
+              <span class="rounded-full border border-neutral-700 px-2 py-0.5">Entrega imediata</span>
+              <span class="rounded-full border border-neutral-700 px-2 py-0.5">Alto impacto</span>
+            </div>
+          </div>
+          <span class="mt-1 hidden text-sm text-neutral-400 group-hover:block">abrir →</span>
+        </div>
+      </a>
+
+      <!-- ITEM 2 -->
+      <a href="#mini-curso-storytelling" class="group block rounded-2xl border border-neutral-800 bg-neutral-900/40 p-4 transition hover:translate-x-0.5 hover:border-neutral-700 hover:bg-neutral-900">
+        <div class="flex items-start gap-3">
+          <span class="mt-1 inline-flex h-9 w-9 items-center justify-center rounded-xl bg-neutral-800 ring-brand">
+            <svg viewBox="0 0 24 24" fill="none" class="h-5 w-5" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 5h14v14H5z" stroke="currentColor" class="text-neutral-300" stroke-width="1.6"/>
+              <path d="M8 9h8M8 12h8M8 15h5" stroke="currentColor" class="text-neutral-500" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <div class="flex-1">
+            <h3 class="text-base font-semibold leading-tight">Mini Curso de Storytelling</h3>
+            <p class="mt-1 text-sm text-neutral-300">Narrativa que instala desejo e acelera conversão em até 90 dias.</p>
+          </div>
+          <span class="mt-1 hidden text-sm text-neutral-400 group-hover:block">abrir →</span>
+        </div>
+      </a>
+
+      <!-- ITEM 3 -->
+      <a href="#estrutura-que-vende" class="group block rounded-2xl border border-neutral-800 bg-neutral-900/40 p-4 transition hover:translate-x-0.5 hover:border-neutral-700 hover:bg-neutral-900">
+        <div class="flex items-start gap-3">
+          <span class="mt-1 inline-flex h-9 w-9 items-center justify-center rounded-xl bg-neutral-800 ring-brand">
+            <svg viewBox="0 0 24 24" fill="none" class="h-5 w-5" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 12h16" stroke="currentColor" class="text-neutral-300" stroke-width="1.6" stroke-linecap="round"/>
+              <circle cx="9" cy="12" r="3.5" stroke="currentColor" class="text-neutral-500" stroke-width="1.4"/>
+              <circle cx="15" cy="12" r="3.5" stroke="currentColor" class="text-neutral-500" stroke-width="1.4"/>
+            </svg>
+          </span>
+          <div class="flex-1">
+            <h3 class="text-base font-semibold leading-tight">Estrutura que Gera Desejo e Vende</h3>
+            <p class="mt-1 text-sm text-neutral-300">Framework de conteúdo + funil pra vender todo mês sem mendigar alcance.</p>
+          </div>
+          <span class="mt-1 hidden text-sm text-neutral-400 group-hover:block">abrir →</span>
+        </div>
+      </a>
+
+      <!-- ITEM 4: MENTORIA (exemplo de destaque) -->
+      <a id="mentoria" href="#aplicar-mentoria" class="group block rounded-2xl border border-orange-900/40 bg-gradient-to-r from-orange-900/20 to-transparent p-4 transition hover:translate-x-0.5 hover:border-orange-800">
+        <div class="flex items-start gap-3">
+          <span class="mt-1 inline-flex h-9 w-9 items-center justify-center rounded-xl bg-brand/10">
+            <svg viewBox="0 0 24 24" fill="none" class="h-5 w-5" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 6.5l6.5 3.5-6.5 3.5L5.5 10z" stroke="currentColor" class="text-orange-300" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M6 14.5h12" stroke="currentColor" class="text-orange-400/70" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <div class="flex-1">
+            <h3 class="text-base font-semibold leading-tight">Mentoria 1:1 (6 meses)</h3>
+            <p class="mt-1 text-sm text-neutral-300">Seleção limitada. Acesso direto e execução guiada.</p>
+          </div>
+          <span class="mt-1 hidden text-sm text-neutral-300 group-hover:block">aplicar →</span>
+        </div>
+      </a>
+
+      <!-- ITEM 5: LISTA DE ESPERA -->
+      <a href="#lista-de-espera" class="group block rounded-2xl border border-neutral-800 bg-neutral-900/40 p-4 transition hover:translate-x-0.5 hover:border-neutral-700 hover:bg-neutral-900">
+        <div class="flex items-start gap-3">
+          <span class="mt-1 inline-flex h-9 w-9 items-center justify-center rounded-xl bg-neutral-800 ring-brand">
+            <svg viewBox="0 0 24 24" fill="none" class="h-5 w-5" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 6v6l4 2" stroke="currentColor" class="text-neutral-300" stroke-width="1.6" stroke-linecap="round"/>
+              <circle cx="12" cy="12" r="8.5" stroke="currentColor" class="text-neutral-500" stroke-width="1.4"/>
+            </svg>
+          </span>
+          <div class="flex-1">
+            <h3 class="text-base font-semibold leading-tight">Lista de Espera</h3>
+            <p class="mt-1 text-sm text-neutral-300">Entre pra ser avisado primeiro quando abrir vaga/lançamento.</p>
+          </div>
+          <span class="mt-1 hidden text-sm text-neutral-400 group-hover:block">entrar →</span>
+        </div>
+      </a>
+    </section>
+
+    <!-- ====== CONTATO / SUPORTE ====== -->
+    <section id="contato" class="mt-8 rounded-2xl border border-neutral-800 bg-neutral-900/40 p-5">
+      <div class="flex items-start gap-3">
+        <span class="mt-1 inline-flex h-9 w-9 items-center justify-center rounded-xl bg-neutral-800 ring-brand">
+          <svg viewBox="0 0 24 24" fill="none" class="h-5 w-5" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 6h16v12H4z" stroke="currentColor" class="text-neutral-300" stroke-width="1.6"/>
+            <path d="M4 9h16" stroke="currentColor" class="text-neutral-500" stroke-width="1.4"/>
+          </svg>
+        </span>
+        <div class="flex-1">
+          <h3 class="text-base font-semibold leading-tight">Contrate / Suporte</h3>
+          <!-- Troque os href pelos seus links -->
+          <div class="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
+            <a class="rounded-xl bg-brand px-4 py-2 text-center text-sm font-semibold text-white hover:opacity-95" href="https://wa.me/SEU_NUMERO" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="rounded-xl border border-neutral-700 px-4 py-2 text-center text-sm font-semibold hover:bg-neutral-900" href="mailto:seuemail@dominio.com">E-mail</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== REDES SOCIAIS ====== -->
+    <footer class="mt-10">
+      <div class="flex items-center justify-center gap-4 text-neutral-400">
+        <!-- Instagram -->
+        <a class="hover:text-neutral-200" href="https://instagram.com/seuusuario" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm5 5a5 5 0 100 10 5 5 0 000-10zm6.5-.25a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0zM12 9a3 3 0 110 6 3 3 0 010-6z"/></svg>
+        </a>
+        <!-- YouTube -->
+        <a class="hover:text-neutral-200" href="https://youtube.com/@seuusuario" target="_blank" rel="noopener" aria-label="YouTube">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5"><path d="M23.5 7.5s-.2-1.5-.8-2.2c-.8-.8-1.6-.8-2-1C17.8 3.8 12 3.8 12 3.8h0s-5.8 0-8.7.5c-.4.1-1.2.1-2 1-.6.7-.8 2.2-.8 2.2S0 9.3 0 11.1v1.7c0 1.8.3 3.6.3 3.6s.2 1.5.8 2.2c.8.8 1.9.8 2.4.9 1.8.2 7.5.5 8.5.5h1.6c0 0 5.8 0 8.7-.5.4-.1 1.2-.1 2-1 .6-.7.8-2.2.8-2.2s.3-1.8.3-3.6v-1.7c0-1.8-.3-3.6-.3-3.6zM9.6 14.9v-6l6 3-6 3z"/></svg>
+        </a>
+        <!-- TikTok -->
+        <a class="hover:text-neutral-200" href="https://tiktok.com/@seuusuario" target="_blank" rel="noopener" aria-label="TikTok">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" class="h-5 w-5"><path d="M21 8.5a7.5 7.5 0 01-4.6-1.5V16a5.5 5.5 0 11-5.5-5.5c.2 0 .4 0 .6.1V8a7.5 7.5 0 003.9 1.1c.3 0 .7 0 1-.1A9.5 9.5 0 0121 10V8.5z"/></svg>
+        </a>
+      </div>
+
+      <p class="mt-6 text-center text-xs text-neutral-500">© <span id="year"></span> Seu Nome. Todos os direitos reservados.</p>
+    </footer>
+  </main>
+
+  <script>
+    // Atualiza ano automaticamente
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- ====== COMO EDITAR (guia rápido) ======
+       1) Troque a cor principal em :root{ --brand: ... }
+       2) Troque a foto de perfil (src do <img>)
+       3) Altere NOME, TAGLINE e botões do header
+       4) Duplique ou apague blocos <a> dentro da seção de links
+       5) Substitua href="#..." pelos seus links reais
+       6) Atualize os links de WhatsApp/Email/Redes
+       7) Publique no seu domínio, GitHub Pages, Vercel, Netlify ou suba na KiwiFi como página estática
+  -->
+</body>
+</html>
